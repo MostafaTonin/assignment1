@@ -1,16 +1,33 @@
-# assginment1
+# Flutter UI Assignment
 
-A new Flutter project.
+This project is a Flutter application that demonstrates a clean and modern UI design.
 
-## Getting Started
+## 📱 App Overview
 
-This project is a starting point for a Flutter application.
+The application contains:
+- Top action buttons (A, B, C)
+- A fancy grid section with numbered cards
+- Status cards displaying:
+  - Active items
+  - Pending items
+  - Completed items
 
-A few resources to get you started if this is your first Flutter project:
+The UI is responsive and designed using Flutter widgets following best practices.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🖼️ App Output
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Below is a screenshot of the application output:
+
+![Home Screen](screenshots/home_screen.png)
+
+## 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- Material Design
+
+## 🚀 How to Run the Project
+
+```bash
+flutter pub get
+flutter run
